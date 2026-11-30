@@ -1,0 +1,38 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+private/
+# Raw logs and backups
+*.log
+*.dump
+*.backup
+*.sql.gz
+backups/
+# Terraform data and plans
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+!*.example.tfvars
+crash.log
+# Local tools and build output
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+*.class
+target/
+build/
+node_modules/
+# OS files and local archives
+.DS_Store
+Thumbs.db
+*.zip
+
