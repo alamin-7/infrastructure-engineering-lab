@@ -8,11 +8,11 @@ Suggested statuses: NOT STARTED, IN PROGRESS, PRACTICED, NEEDS REVIEW.
 | --- | --- | --- | --- |
 | Linux | NOT STARTED | | |
 | Networking | NOT STARTED | | |
-| PostgreSQL and database access | NOT STARTED | | |
+| PostgreSQL and database access | PRACTICED | [Private VNet setup](databases/azure-postgresql-private-vnet.md) | |
 | Environments and configuration | NOT STARTED | | |
-| Azure fundamentals | NOT STARTED | | |
+| Azure fundamentals | PRACTICED | [Private VNet setup](databases/azure-postgresql-private-vnet.md) | |
 | Deployment and containers | NOT STARTED | | |
-| Backup, restore, and migrations | NOT STARTED | | |
+| Backup, restore, and migrations | IN PROGRESS | [Database restore](databases/azure-postgresql-private-vnet.md) | |
 | Observability | NOT STARTED | | |
 | Design decisions | NOT STARTED | | |
 | Troubleshooting | NOT STARTED | | |

@@ -23,5 +23,5 @@ Keep exact observations separate from predictions. A successful backup command a
 
 ## My notes
 
-Add links to your notes here.
+- [Azure PostgreSQL in a private VNet](azure-postgresql-private-vnet.md): completed setup steps, decisions, and generic commands.
 

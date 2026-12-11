@@ -54,7 +54,7 @@ Use synthetic records, fictional scenarios, and placeholders for commands requir
 
 Infrastructure is practiced manually first. Codex will be introduced later for reviewing notes and assisting with repeatable work that is already understood.
 
-## Starter status
+## Current status
 
-This starter contains topic indexes, templates, a roadmap, and one illustrative note. It contains no completed cloud deployment, provisioned resources, private environment inventory, or executed experiment results.
+This repository contains topic indexes, templates, a roadmap, and a completed [Azure PostgreSQL test setup note](databases/azure-postgresql-private-vnet.md). Other topics remain outlines until they are practiced and documented.
 
